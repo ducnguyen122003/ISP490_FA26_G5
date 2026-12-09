@@ -1,5 +1,5 @@
 function greet(name) {
-  return `Hello , ${name}!`;
+  return `Minh , ${name}!`;
 }
 
 console.log(greet('BK-VTCMS'));
