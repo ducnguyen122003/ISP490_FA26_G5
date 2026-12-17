@@ -1,5 +1,5 @@
 function greet(name) {
-  return `Minh , ${name}!`;
+  return `Hello , ${name}!`;
 }
 
 console.log(greet('Hello'));
