@@ -1,5 +1,5 @@
 function greet(name) {
-  return `Hello , ${name}!`;
+  return `HelloWorld , ${name}!`;
 }
 
-console.log(great('Hello'));
+console.log(great('HelloWorld'));
